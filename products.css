@@ -1,0 +1,12 @@
+.row{
+    background-color: aqua;
+    align-items: center;
+}
+.row img{
+    max-width: 500px;
+    width: 100%;
+    
+}
+.row p{
+    display: inline;
+}
